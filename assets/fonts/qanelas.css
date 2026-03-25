@@ -1,0 +1,125 @@
+/* Black */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-BlackItalic.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* ExtraBold */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-ExtraBoldItalic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+}
+
+/* Bold */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-BoldItalic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* SemiBold */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-SemiBoldItalic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* Medium */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-MediumItalic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* Regular */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-RegularItalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Light */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-LightItalic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+/* Thin */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-Thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-ThinItalic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+}
+
+/* UltraLight */
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-UltraLight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Qanelas';
+  src: url('./Qanelas-UltraLightItalic.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+}
