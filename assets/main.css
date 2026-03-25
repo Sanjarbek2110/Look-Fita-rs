@@ -2007,11 +2007,11 @@ margin-bottom: 40px;
     animation: scroll 60s linear infinite;
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 80px;
     }
 
     .your_infrastructure .container .images{
-        gap: 40px;
+        gap: 80px;
     }
 
     .db{
@@ -2243,6 +2243,10 @@ margin-bottom: 40px;
 @media(max-width:730px){
     .heder_and_hero{
         padding-top: 104px;
+    }
+
+    .modal .about br{
+        display:none;
     }
 }
 
