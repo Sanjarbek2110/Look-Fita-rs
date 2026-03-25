@@ -125,7 +125,7 @@ document.addEventListener("DOMContentLoaded", function () {
 const swiper = new Swiper('.rightt', {
   direction: 'horizontal',
   loop: false,
-  speed: 800,      
+  speed: 400,      
   spaceBetween: 20,   // typo to‘g‘rilandi
   clickable: true,    // typo to‘g‘rilandi
   // autoplay: {
